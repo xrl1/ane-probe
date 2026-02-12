@@ -1,0 +1,169 @@
+op_name,status,preferred,supported,op_in_plan,cost,shape,dtype,reason
+_const_symbolic,skipped,,,,,,,required Internal input: val
+abs,ok,CPU,"CPU,GPU,ANE",ios18.abs,1.0,8x8,fp16,
+acos,ok,CPU,"CPU,GPU",ios18.acos,1.0,8x8,fp16,
+add,ok,CPU,"CPU,GPU,ANE",ios18.add,1.0,8x8,fp16,
+affine,skipped,,,,,,,required string input: sampling_mode
+argsort,ok,CPU,"CPU,GPU",argsort,1.0,8x8,fp16,
+asin,ok,CPU,"CPU,GPU",ios18.asin,1.0,8x8,fp16,
+atan,ok,CPU,"CPU,GPU,ANE",ios18.atan,1.0,8x8,fp16,
+atanh,ok,CPU,"CPU,GPU",ios18.atanh,1.0,8x8,fp16,
+avg_pool,skipped,,,,,,,required string input: pad_type
+band_part,ok,CPU,"CPU,GPU",band_part,1.0,8x8,fp16,
+batch_norm,ok,CPU,"CPU,GPU,ANE",ios18.batch_norm,1.0,1x4x8x8,fp16,
+batch_to_space,ok,CPU,"CPU,GPU,ANE",batch_to_space,1.0,4x1x2x2,fp16,
+cast,ok,ANE,"CPU,GPU,ANE",identity,,8x8,fp16,
+ceil,ok,CPU,"CPU,GPU,ANE",ios18.ceil,1.0,8x8,fp16,
+clamped_relu,ok,CPU,"CPU,GPU,ANE",ios18.clamped_relu,1.0,8x8,fp16,
+classify,skipped,,,,,,,required List input: classes
+clip,ok,CPU,"CPU,GPU,ANE",ios18.clip,1.0,8x8,fp16,
+concat,skipped,,,,,,,required Tuple input: values
+cond,skipped,,,,,,,primary input is bool-only
+const,skipped,,,,,,,required Internal input: val
+constexpr_affine_dequantize,skipped,,,,,,,constexpr: compile-time weight decompression
+constexpr_blockwise_shift_scale,skipped,,,,,,,constexpr: compile-time blockwise dequantization
+constexpr_cast,skipped,,,,,,,required string input: output_dtype
+constexpr_lut_to_dense,skipped,,,,,,,constexpr: compile-time LUT decompression
+constexpr_lut_to_sparse,skipped,,,,,,,constexpr: compile-time LUT sparse decompression
+constexpr_sparse_blockwise_shift_scale,skipped,,,,,,,constexpr: compile-time sparse blockwise dequantization
+constexpr_sparse_to_dense,skipped,,,,,,,constexpr: compile-time sparse decompression
+conv,ok,CPU,"CPU,GPU,ANE",ios18.conv,1.0,1x8x8,fp16,
+conv_quantized,skipped,,,,,,,required string input: quantization_type
+conv_transpose,ok,CPU,"CPU,GPU,ANE",ios18.conv_transpose,1.0,1x2x8x8,fp16,
+cos,ok,CPU,"CPU,GPU,ANE",ios18.cos,1.0,8x8,fp16,
+cosh,ok,CPU,"CPU,GPU",ios18.cosh,1.0,8x8,fp16,
+crop,ok,CPU,"CPU,GPU,ANE",crop,1.0,1x1x8x8,fp16,
+crop_resize,skipped,,,,,,,crashes Core ML compiler (segfault) on iOS17+
+cumsum,ok,CPU,"CPU,GPU",ios16.cumsum,1.0,8x8,fp16,
+depth_to_space,ok,CPU,"CPU,GPU,ANE",depth_to_space,1.0,1x1x8x8,fp16,
+dequantize,ok,CPU,"CPU,GPU,ANE",ios18.dequantize,0.377431906614786,8x8,int8,
+einsum,skipped,,,,,,,required Tuple input: values
+elu,ok,CPU,"CPU,GPU,ANE",ios18.elu,1.0,8x8,fp16,
+equal,ok,CPU,"CPU,GPU,ANE",ios18.equal,0.5,8x8,fp16,
+erf,ok,CPU,"CPU,GPU,ANE",ios18.erf,1.0,8x8,fp16,
+exp,ok,CPU,"CPU,GPU,ANE",ios18.exp,1.0,8x8,fp16,
+exp2,ok,CPU,"CPU,GPU,ANE",ios18.exp2,1.0,8x8,fp16,
+expand_dims,ok,CPU,"CPU,GPU,ANE",ios18.expand_dims,1.0,8x8,fp16,
+fill,ok,CPU,"CPU,GPU,ANE",ios18.add,1.0,8x8,fp16,
+fill_like,ok,CPU,"CPU,GPU,ANE",ios16.fill_like,0.4018691588785046,8x8,fp16,
+flatten2d,ok,CPU,"CPU,GPU,ANE",flatten2d,1.0,8x8,fp16,
+floor,ok,CPU,"CPU,GPU,ANE",ios18.floor,1.0,8x8,fp16,
+floor_div,ok,CPU,"CPU,GPU,ANE",ios18.floor_div,1.0,8x8,fp16,
+gather,ok,CPU,"CPU,GPU,ANE",ios18.gather,1.0,8x8,fp16,
+gather_along_axis,ok,CPU,"CPU,GPU,ANE",ios18.gather_along_axis,1.0,8x8,fp16,
+gather_nd,ok,CPU,"CPU,GPU,ANE",ios18.gather_nd,1.0,4x4,fp16,
+gelu,ok,CPU,"CPU,GPU,ANE",ios18.gelu,1.0,8x8,fp16,
+greater,ok,CPU,"CPU,GPU,ANE",ios18.greater,0.5,8x8,fp16,
+greater_equal,ok,CPU,"CPU,GPU,ANE",ios18.greater_equal,0.5,8x8,fp16,
+gru,ok,CPU,"CPU,GPU",ios18.gru,1.0,4x1x8,fp16,
+identity,skipped,,,,,,,required ListOrTensorOrDict input: x
+instance_norm,ok,CPU,"CPU,GPU,ANE",ios18.instance_norm,1.0,1x8x8,fp16,
+inverse,ok,CPU,"CPU,GPU,ANE",ios18.inverse,1.0,8x8,fp16,
+l2_norm,ok,CPU,"CPU,GPU,ANE",ios18.l2_norm,1.0,1x8x8,fp16,
+l2_pool,skipped,,,,,,,required string input: pad_type
+layer_norm,ok,CPU,"CPU,GPU,ANE",ios18.layer_norm,1.0,1x8x8,fp16,
+leaky_relu,ok,CPU,"CPU,GPU,ANE",ios18.leaky_relu,1.0,8x8,fp16,
+less,ok,CPU,"CPU,GPU,ANE",ios18.less,0.5,8x8,fp16,
+less_equal,ok,CPU,"CPU,GPU,ANE",ios18.less_equal,0.5,8x8,fp16,
+linear,ok,CPU,"CPU,GPU,ANE",ios18.linear,1.0,1x8x8,fp16,
+linear_activation,ok,CPU,"CPU,GPU,ANE",ios18.linear_activation,1.0,8x8,fp16,
+list_gather,skipped,,,,,,,required List input: ls
+list_length,skipped,,,,,,,required List input: ls
+list_read,skipped,,,,,,,required List input: ls
+list_scatter,skipped,,,,,,,required List input: ls
+list_write,skipped,,,,,,,required List input: ls
+local_response_norm,ok,CPU,"CPU,GPU,ANE",ios18.local_response_norm,1.0,1x8x8,fp16,
+log,ok,CPU,"CPU,GPU,ANE",ios18.log,1.0,8x8,fp16,
+logical_and,skipped,,,,,,,primary input is bool-only
+logical_not,skipped,,,,,,,primary input is bool-only
+logical_or,skipped,,,,,,,primary input is bool-only
+logical_xor,skipped,,,,,,,primary input is bool-only
+lstm,ok,CPU,"CPU,GPU",ios18.lstm,1.0,4x1x8,fp16,
+make_list,skipped,,,,,,,required Tuple input: elem_shape
+matmul,ok,CPU,"CPU,GPU,ANE",ios18.matmul,1.0,8x8,fp16,
+max_pool,skipped,,,,,,,required string input: pad_type
+maximum,ok,CPU,"CPU,GPU,ANE",ios18.maximum,1.0,8x8,fp16,
+minimum,ok,CPU,"CPU,GPU,ANE",ios18.minimum,1.0,8x8,fp16,
+mod,ok,CPU,"CPU,GPU",ios18.mod,1.0,8x8,fp16,
+mul,ok,CPU,"CPU,GPU,ANE",ios18.mul,1.0,8x8,fp16,
+non_maximum_suppression,ok,CPU,CPU,ios18.non_maximum_suppression,1.0,1x4x4,fp16,
+non_zero,ok,CPU,CPU,non_zero,,8x8,fp16,
+not_equal,ok,CPU,"CPU,GPU,ANE",ios18.not_equal,0.5,8x8,fp16,
+one_hot,ok,CPU,"CPU,GPU",one_hot,1.0,8,int32,
+pad,ok,CPU,"CPU,GPU,ANE",pad,1.0,8x8,fp16,
+pixel_shuffle,ok,CPU,"CPU,GPU,ANE",pixel_shuffle,1.0,1x1x8x8,fp16,
+pixel_unshuffle,ok,CPU,"CPU,GPU,ANE",ios16.pixel_unshuffle,1.0,1x1x8x8,fp16,
+pow,ok,CPU,"CPU,GPU,ANE",ios18.pow,1.0,8x8,fp16,
+prelu,ok,CPU,"CPU,GPU,ANE",ios18.leaky_relu,1.0,1x4x8x8,fp16,
+quantize,skipped,,,,,,,required string input: output_dtype
+random_bernoulli,ok,CPU,"CPU,GPU",ios18.random_bernoulli,0.07711378979640242,8x8,fp32,
+random_categorical,ok,CPU,CPU,ios18.random_categorical,1.0,8x8,fp16,
+random_normal,ok,CPU,"CPU,GPU",ios18.random_normal,0.07811505798844112,8x8,fp32,
+random_uniform,ok,CPU,"CPU,GPU",ios18.random_uniform,0.07811505798844112,8x8,fp32,
+range_1d,ok,CPU,"CPU,GPU,ANE",ios18.cast,0.22595750490075567,8,fp32,
+read_state,skipped,,,,,,,required State input: input
+real_div,ok,CPU,"CPU,GPU,ANE",ios18.mul,1.0,8x8,fp16,
+reduce_argmax,ok,CPU,"CPU,GPU",ios18.reduce_argmax,1.0,8x8,fp16,
+reduce_argmin,ok,CPU,"CPU,GPU",ios18.reduce_argmin,1.0,8x8,fp16,
+reduce_l1_norm,ok,CPU,"CPU,GPU,ANE",ios16.reduce_l1_norm,0.5057915057915059,8x8,fp16,
+reduce_l2_norm,ok,CPU,"CPU,GPU,ANE",ios16.reduce_l2_norm,0.5057915057915059,8x8,fp16,
+reduce_log_sum,ok,CPU,"CPU,GPU,ANE",ios16.reduce_log_sum,0.5057915057915059,8x8,fp16,
+reduce_log_sum_exp,ok,CPU,"CPU,GPU,ANE",ios16.reduce_log_sum_exp,0.5057915057915059,8x8,fp16,
+reduce_max,ok,CPU,"CPU,GPU,ANE",ios16.reduce_max,0.5057915057915059,8x8,fp16,
+reduce_mean,ok,CPU,"CPU,GPU,ANE",ios16.reduce_mean,0.5057915057915059,8x8,fp16,
+reduce_min,ok,CPU,"CPU,GPU,ANE",ios16.reduce_min,0.5057915057915059,8x8,fp16,
+reduce_prod,ok,CPU,"CPU,GPU",ios16.reduce_prod,0.5057915057915059,8x8,fp16,
+reduce_sum,ok,CPU,"CPU,GPU,ANE",ios16.reduce_sum,0.5057915057915059,8x8,fp16,
+reduce_sum_square,ok,CPU,"CPU,GPU,ANE",ios16.reduce_sum_square,0.5057915057915059,8x8,fp16,
+relu,ok,CPU,"CPU,GPU,ANE",ios18.relu,1.0,8x8,fp16,
+relu6,ok,CPU,"CPU,GPU,ANE",ios18.relu6,1.0,8x8,fp16,
+resample,skipped,,,,,,,required string input: sampling_mode
+reshape,ok,CPU,"CPU,GPU,ANE",ios18.reshape,1.0,8x8,fp16,
+reshape_like,skipped,,,,,,,required Tuple input: ref_tensors
+resize,skipped,,,,,,,iOS17+ resize requires dynamic shape inference; use resize_bilinear/resize_nearest_neighbor
+resize_bilinear,ok,CPU,"CPU,GPU,ANE",ios16.resize_bilinear,1.0,1x8x8,fp16,
+resize_nearest_neighbor,ok,CPU,"CPU,GPU,ANE",resize_nearest_neighbor,1.0,1x1x8x8,fp16,
+reverse,ok,CPU,"CPU,GPU,ANE",ios18.reverse,1.0,8x8,fp16,
+reverse_sequence,ok,CPU,CPU,ios18.reverse_sequence,1.0,8x4,fp16,
+rnn,ok,CPU,"CPU,GPU",ios18.rnn,1.0,4x1x8,fp16,
+round,ok,CPU,"CPU,GPU,ANE",ios18.round,1.0,8x8,fp16,
+rsqrt,ok,CPU,"CPU,GPU,ANE",ios18.rsqrt,1.0,8x8,fp16,
+scaled_dot_product_attention,ok,CPU,"CPU,GPU,ANE",ios18.scaled_dot_product_attention,1.0,1x8x8,fp16,
+scaled_tanh,ok,CPU,"CPU,GPU,ANE",ios18.scaled_tanh,1.0,8x8,fp16,
+scatter,ok,CPU,"CPU,GPU",ios18.scatter,1.0,4x4,fp16,
+scatter_along_axis,ok,CPU,"CPU,GPU",ios18.scatter_along_axis,1.0,8x8,fp16,
+scatter_nd,ok,CPU,"CPU,GPU",ios18.scatter_nd,1.0,4x4,fp16,
+select,skipped,,,,,,,primary input is bool-only
+shape,ok,unknown,,identity,,8x8,fp16,
+sigmoid,ok,CPU,"CPU,GPU,ANE",ios18.sigmoid,1.0,8x8,fp16,
+sigmoid_hard,ok,CPU,"CPU,GPU,ANE",ios18.sigmoid_hard,1.0,8x8,fp16,
+sign,ok,CPU,"CPU,GPU,ANE",ios18.sign,1.0,8x8,fp16,
+silu,ok,CPU,"CPU,GPU,ANE",ios18.silu,1.0,8x8,fp16,
+sin,ok,CPU,"CPU,GPU,ANE",ios18.sin,1.0,8x8,fp16,
+sinh,ok,CPU,"CPU,GPU",ios18.sinh,1.0,8x8,fp16,
+slice_by_index,ok,CPU,"CPU,GPU,ANE",ios18.slice_by_index,1.0,8x8,fp16,
+slice_by_size,ok,CPU,"CPU,GPU,ANE",ios18.slice_by_size,1.0,8x8,fp16,
+slice_update,ok,CPU,"CPU,GPU",ios18.slice_update,1.0,8x8,fp16,
+sliding_windows,ok,CPU,CPU,ios18.sliding_windows,1.0,8x8,fp16,
+softmax,ok,CPU,"CPU,GPU,ANE",ios18.softmax,1.0,8x8,fp16,
+softplus,ok,CPU,"CPU,GPU,ANE",ios18.softplus,1.0,8x8,fp16,
+softplus_parametric,ok,CPU,"CPU,GPU,ANE",ios18.softplus_parametric,1.0,1x4x8x8,fp16,
+softsign,ok,CPU,"CPU,GPU,ANE",ios18.softsign,1.0,8x8,fp16,
+space_to_batch,ok,CPU,"CPU,GPU,ANE",space_to_batch,1.0,1x1x8x8,fp16,
+space_to_depth,ok,CPU,"CPU,GPU,ANE",space_to_depth,1.0,1x1x8x8,fp16,
+split,ok,CPU,"CPU,GPU,ANE",split,1.0,8x8,fp16,
+sqrt,ok,CPU,"CPU,GPU,ANE",ios18.sqrt,1.0,8x8,fp16,
+square,ok,CPU,"CPU,GPU,ANE",ios18.square,1.0,8x8,fp16,
+squeeze,ok,CPU,"CPU,GPU,ANE",ios18.squeeze,1.0,8x8,fp16,
+stack,skipped,,,,,,,required Tuple input: values
+sub,ok,CPU,"CPU,GPU,ANE",ios18.sub,1.0,8x8,fp16,
+tan,ok,CPU,"CPU,GPU",ios18.tan,1.0,8x8,fp16,
+tanh,ok,CPU,"CPU,GPU,ANE",ios18.tanh,1.0,8x8,fp16,
+threshold,ok,CPU,"CPU,GPU,ANE",ios18.threshold,1.0,8x8,fp16,
+thresholded_relu,ok,CPU,"CPU,GPU,ANE",ios18.thresholded_relu,1.0,8x8,fp16,
+tile,ok,CPU,"CPU,GPU,ANE",tile,1.0,8x8,fp16,
+topk,ok,CPU,"CPU,GPU,ANE",ios18.topk,0.7635467980295566,8x8,fp16,
+transpose,ok,CPU,"CPU,GPU,ANE",ios18.transpose,1.0,8x8,fp16,
+upsample_bilinear,ok,CPU,"CPU,GPU,ANE",ios16.upsample_bilinear,1.0,1x8x8,fp16,
+upsample_nearest_neighbor,ok,CPU,"CPU,GPU,ANE",upsample_nearest_neighbor,1.0,1x8x8,fp16,
+while_loop,skipped,,,,,,,required internal input: _cond
