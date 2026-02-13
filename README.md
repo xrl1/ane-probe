@@ -78,7 +78,7 @@ ane_probe/
 ## Setup
 
 ```bash
-git clone https://github.com/<owner>/ANE-probe.git
+git clone https://github.com/xrl1/ANE-probe.git
 cd ANE-probe
 python -m venv .venv
 source .venv/bin/activate
